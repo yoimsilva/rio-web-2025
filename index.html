@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Briket Arang Nusantara – High Quality Export</title>
+
+<style>
+    :root{
+        --primary:#7a0000;
+        --secondary:#b30000;
+        --light:#ffffff;
+        --dark:#111111;
+    }
+    body{ margin:0; font-family:'Poppins',sans-serif; background:#f6f6f6; color:#222; }
+
+    /* NAVBAR */
+    nav{
+        background:var(--primary);
+        padding:18px 10%;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        position:sticky;
+        top:0;
+        z-index:10;
+    }
+    nav h2{ color:white; margin:0; }
+    nav a{
+        color:white;
+        margin-left:25px;
+        text-decoration:none;
+        font-weight:600;
+        font-size:16px;
+    }
+
+    /* HERO */
+    .hero{
+        background:url('foto-briket-hero.jpg') center/cover no-repeat;
+        padding:150px 10%;
+        color:white;
+        text-shadow:0 2px 10px black;
+    }
+    .hero h1{ font-size:48px; margin:0; }
+    .hero p{ max-width:520px; font-size:19px; }
+    .cta{
+        background:var(--secondary);
+        padding:12px 20px;
+        border-radius:8px;
+        color:white;
+        display:inline-block;
+        margin-top:20px;
+        text-decoration:none;
+        font-weight:600;
+    }
+
+    /* SECTION */
+    section{ padding:60px 10%; }
+    h2{ color:var(--primary); font-size:32px; }
+    
+    .grid-3{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+        gap:30px;
+    }
+    .card{
+        background:white;
+        padding:25px;
+        border-radius:12px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <h2>BRIKET NUSANTARA</h2>
+    <div>
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="keunggulan.html">Keunggulan</a>
+        <a href="kontak.html">Kontak</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>Premium Coconut & Wood Charcoal Briquette</h1>
+    <p>Kualitas terbaik untuk kebutuhan BBQ, Hookah, dan industri. Tersertifikasi, ramah lingkungan, dan siap ekspor ke seluruh dunia.</p>
+    <a class="cta" href="produk.html">Lihat Produk Kami</a>
+</div>
+
+<section>
+    <h2>Tentang Perusahaan</h2>
+    <p>
+        Briket Nusantara adalah produsen briket arang premium yang berlokasi di Indonesia.
+        Kami telah mengekspor ke lebih dari 18 negara termasuk Dubai, Turki, Jepang, Korea Selatan,
+        Arab Saudi, Australia, dan Eropa. Fokus kami adalah menghasilkan briket dengan standar internasional,
+        konsistensi tinggi, serta kualitas terbaik yang memenuhi kebutuhan pasar global.
+    </p>
+</section>
+
+<section>
+    <h2>Kategori Produk</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>Briket Kelapa Premium</h3>
+            <p>Panas stabil 2+ jam, ash content rendah, tanpa bau & tanpa asap.</p>
+        </div>
+        <div class="card">
+            <h3>Briket Kayu Hardwood</h3>
+            <p>Sempurna untuk BBQ restaurant, grill, dan industrial heating.</p>
+        </div>
+        <div class="card">
+            <h3>Briket Ekspor Premium</h3>
+            <p>Cube, Hexa, Finger – Kualitas terbaik untuk pasar internasional.</p>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
